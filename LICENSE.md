@@ -1,4 +1,4 @@
-#  
+#  Avançado brainrot evolution script é o melhor brainrot evolution script com teletransporte e voar. Seguro, confiável e otimizado para máximo desempenho.
 
 
 
